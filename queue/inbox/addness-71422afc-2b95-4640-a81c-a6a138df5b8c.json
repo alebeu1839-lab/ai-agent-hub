@@ -1,0 +1,15 @@
+{
+  "id": "addness-71422afc-2b95-4640-a81c-a6a138df5b8c",
+  "title": "自己成長エンジン：Addness配下11工程を連続実装・検収",
+  "instructions": "本人2026-11-30実行承認済。12/1リセット前のサブスク利用枠を積極活用。追加課金・公開・本番・main・My Addness・PR #3変更は禁止。Addness親 https://www.addness.com/goals/71422afc-2b95-4640-a81c-a6a138df5b8c と全子（既存9＋Watch/共通ルール計11）をMCPで読み、既存作業ツリー/キュー/claim/ロック/先行実装を点検して二重起動させず、依存順に全件連続実行。親の直列パイプラインを唯一の統括とし、子が個別受信済みならその成果を再利用、競合があれば先着優先。Claude Code統括、Codex実装・テスト、相互レビュー。片方の上限時は既存サブスク範囲で他方に引継ぎ。基準ブランチは既存設定例と同じ claude/funny-johnson-d34brp（実機の最新安全基盤を確認し、差分があれば既存機能を失わないよう隔離・記録）。01棚卸し→AGIAgent/self-improving-skills静的審査と比較→03共有台帳→04成長専用枠＋能動探索→05Addness書戻し→06評価・改善→08Watch→09共通ルール→07総合検収。候補固定SHA: self-improving-skills 62d15b60d0442ba7777eaf82f9f2050e87c18e85 (MIT); Hermes self-evolution 0a929e3aa20e15cf04dc7c28492a7d41a5139125 (ライセンス要確認); GEPA ce5b0d6e3d6af6c6dbec6de2c54536bbb961d309 (MIT); AGIAgent 01aa144504cb7b6df1bfefa602c70529b64bd0d2 (ライセンス要確認)。未審査の外部コード・フックを実行しない。ライセンス/通信/依存/権限/コストを確認し不適合は同等ローカル代替。既存実行3枠を優先、成長枠1、重複排除、永続化、評価ゲート、ロールバック、停止/再起動、フェイルオーバーをテスト。Watchは公開許可動画のみ、外部API送信なし。全工程を1回の実行で可能な限り進め、停止時は原因と再開位置を記録して独立工程へ。各子に測定値・SHA・テスト・採否を記録し、実機PASSの子だけ完了。親の完了は全11子の検収後。課金・公開・マージ・重要設定変更は実施しない。",
+  "repo": "alebeu1839-lab/ai-agent-hub",
+  "base_branch": "claude/funny-johnson-d34brp",
+  "mode": "implement",
+  "requested_by": "chatgpt",
+  "acceptance": [
+    "全11子の完了条件を満たした証拠をAddnessへ保存",
+    "既存Hub全回帰＋隔離E2E＋実機の両CLI連携PASS",
+    "探索→評価→比較→採否→記憶→再実行の重複防止・復旧PASS",
+    "main・本番・追加課金なし、専用作業ブランチのみ"
+  ]
+}
