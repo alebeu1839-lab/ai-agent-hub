@@ -11,5 +11,13 @@
     "既存Hub全回帰＋隔離E2E＋実機の両CLI連携PASS",
     "探索→評価→比較→採否→記憶→再実行の重複防止・復旧PASS",
     "main・本番・追加課金なし、専用作業ブランチのみ"
-  ]
+  ],
+  "_state": {
+    "authorised": "submitter verification disabled in config",
+    "status": "running",
+    "runner": "windows-main",
+    "claimed_at": "2026-11-30T13:07:20Z",
+    "updated_at": "2026-11-30T13:07:20Z",
+    "attempts": 1
+  }
 }

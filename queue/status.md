@@ -1,10 +1,10 @@
 # Agent queue status
 
-_updated 2026-11-30T13:07:04Z_
+_updated 2026-11-30T13:07:21Z_
 
 | state | id | title | attempts | updated | result |
 |---|---|---|---|---|---|
-| inbox | addness-71422afc-2b95-4640-a81c-a6a138df5b8c | 自己成長エンジン：Addness配下11工程を連続実装・検収 | 0 |  |  |
+| running | addness-71422afc-2b95-4640-a81c-a6a138df5b8c | 自己成長エンジン：Addness配下11工程を連続実装・検収 | 1 | 2026-11-30T13:07:20Z |  |
 | inbox | addness-c4c6a24c-0835-4cd2-bca9-c63ae891b760 | 【Claude Code PC】PC稼働確認・安全な遠隔復旧経路を検証 | 0 |  |  |
 | failed | 20261119-windows-01 | Windows runner verification with real Codex | 0 | 2026-11-21T05:46:10Z | results/20261119-windows-01/report.md |
 | done | 20261119-smoke-01 | Smoke test: redact regression tests | 1 | 2026-11-19T05:30:43Z | results/20261119-smoke-01/report.md |
