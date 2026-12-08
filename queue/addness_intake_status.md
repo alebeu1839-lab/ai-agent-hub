@@ -1,6 +1,6 @@
 # Addness intake status
 
-- **status:** cooldown: Claude usage limit
+- **status:** ok
 - **runner:** `windows-myaddness`
-- **updated:** 2026-12-07T23:59:42Z
-- **detail:** Claude subscription limit; resume at 2026-12-08T04:00:00Z
+- **updated:** 2026-12-08T04:22:22Z
+- **detail:** intake=[] writeback=[]
