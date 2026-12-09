@@ -1,6 +1,8 @@
 # Addness intake status
 
-- **status:** error: addness
+- **status:** blocked: addness auth
 - **runner:** `windows-myaddness`
-- **updated:** 2026-12-09T15:13:00Z
-- **detail:** bad Addness answer (exit 0): `created_at` holds just the date.\n- `[ウィジェット: AIメモリ]` in the body is how Addness shows an embedded widget. I left it as it came back.","ttft_ms":3235,"type":"result","duration_ms":65396,"uuid":"02acc083-ba27-4ef5-b932-145fbfa80028","ttft_stream_ms":2599,"time_to_request_ms":482,"first_content_frame_ms":2600,"queued_turn_count":0,"result_index":0,"credential_expires_at":"2026-12-13T11:48:44.633Z"}
+- **updated:** 2026-12-09T15:38:12Z
+- **detail:** rue,"num_turns":2,"subtype":"success","api_error_status":429,"api_error_type":"rate_limit_error","api_error_origin":"first_party","api_error":"usage_limit_reached","result":"You've hit your 5-hour limit · resets 5am (Etc/GMT-9)","type":"result","duration_ms":4038,"uuid":"91a34dd1-e5bc-45d5-94d7-af99be17b7d9","queued_turn_count":0,"result_index":0,"credential_expires_at":"2026-12-13T11:48:44.633Z"}
+
+**Owner action needed:** re-authenticate the Addness MCP connection in Claude Code on the runner PC (`claude` → `/mcp` → addness → authenticate). The runner keeps polling and resumes automatically.
